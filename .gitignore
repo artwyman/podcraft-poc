@@ -1,0 +1,13 @@
+/target
+.env
+*.db
+tmp
+*.pprof
+pod2-onchain
+
+
+# Added by cargo
+#
+# already existing elements were commented out
+
+#/target
