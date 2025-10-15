@@ -3,5 +3,6 @@ resolver = "3"
 members = ["craftlib"]
 
 [workspace.dependencies]
-pod2 = { git = "https://github.com/0xPARC/pod2.git", rev = "fbf75a8f53d1dde67e8346fbc83e06532d5e15bd", default-features=false, features = ["backend_plonky2", "zk", "disk_cache"] }
-pod2_solver = { git = "https://github.com/0xPARC/pod2-client", rev="b3236b1ea468d25219cd2cf33a1c250ffc61d8f2" }
+anyhow = "1.0.56"
+pod2 = { git = "https://github.com/0xPARC/pod2.git", rev = "ffed5b4fbda9189d7452824a54978a730cb10964", default-features=false, features = ["backend_plonky2", "zk", "disk_cache"] }
+pod2_solver = { git = "https://github.com/0xPARC/pod2-client", rev="ed4e363d33bec002823d3cdbb105a95e6c3b0739" }
